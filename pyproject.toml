@@ -1,0 +1,22 @@
+[project]
+name = "fastapi-hexagon"
+version = "0.1.0"
+description = "RPG API with FastAPI and hexagonal architecture"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn>=0.34.0",
+    "pydantic>=2.10.0",
+    "sqlalchemy>=2.0.37",
+    "httpx>=0.28.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
